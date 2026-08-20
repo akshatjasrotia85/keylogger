@@ -1,0 +1,3 @@
+keyboard
+nuitka
+pyqt5
